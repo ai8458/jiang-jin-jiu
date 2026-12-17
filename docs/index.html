@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08181e">
+  <title>将进酒 · 李白 | 国风动画与朗诵</title>
+  <meta name="description" content="李白《将进酒》全文。观看国风动画，听配乐朗诵或纯人声，下载影片与字幕。">
+  <meta property="og:image" content="https://ai8458.github.io/jiang-jin-jiu/poster.jpg">
+  <style>
+    :root { color-scheme: dark; background: #08181e; color: #f9eed5; font: 16px/1.65 system-ui, sans-serif; }
+    body { margin: 0; background: radial-gradient(ellipse at 40% 0, #1e3f41, transparent 55%); }
+    main { max-width: 992px; margin: auto; padding: clamp(20px, 4vw, 44px) 5% 56px; }
+    header, .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    header { margin-bottom: 22px; }
+    h1 { display: flex; align-items: center; gap: 14px; margin: 0; font: 500 clamp(36px, 6vw, 64px)/1.1 KaiTi, STKaiti, serif; letter-spacing: .1em; }
+    h1 span { writing-mode: vertical-rl; padding: 5px 3px; background: #ac3926; color: #fff2cf; font-size: .32em; letter-spacing: .16em; border-radius: 3px; }
+    .meta, footer { color: #b7cbc6; font-size: 14px; }
+    .meta { text-align: right; font-variant-numeric: tabular-nums; }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 5px; box-shadow: 0 14px 42px #0005; }
+    nav { display: flex; gap: 24px; margin: 10px 0 24px; justify-content: end; }
+    a { color: #edc887; text-underline-offset: 5px; padding: 9px 0; font-size: 14px; }
+    a:hover { color: #fff3cd; }
+    section { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px 36px; }
+    article, footer { border-top: 1px solid #c7daca36; }
+    article { padding-top: 10px; }
+    h2 { font: 500 22px/1.5 "Songti SC", SimSun, serif; letter-spacing: .11em; margin: 0; }
+    audio { display: block; width: 100%; margin: 8px 0; height: 42px; }
+    footer { margin-top: 26px; padding-top: 18px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>将进酒<span>李白</span></h1>
+      <div class="meta">唐诗 · 国风动画<br>01:54　1080p</div>
+    </header>
+    <video controls playsinline preload="none" poster="poster.jpg" src="film.mp4" aria-label="《将进酒》国风动画，含中文字幕">
+      <a href="film.mp4">打开影片</a>
+    </video>
+    <nav aria-label="影片下载">
+      <a href="film.mp4" download="将进酒.mp4">下载影片 · 84 MB</a>
+      <a href="poem.srt" download="将进酒.srt">下载字幕 · SRT</a>
+    </nav>
+    <section aria-label="朗诵音频">
+      <article>
+        <div class="bar">
+          <h2>配乐朗诵</h2>
+          <a href="music.mp3" download="将进酒·配乐朗诵.mp3" aria-label="下载配乐朗诵 MP3">下载 MP3</a>
+        </div>
+        <audio controls preload="metadata" src="music.mp3" aria-label="配乐朗诵"></audio>
+      </article>
+      <article>
+        <div class="bar">
+          <h2>纯人声朗诵</h2>
+          <a href="voice.mp3" download="将进酒·纯朗诵.mp3" aria-label="下载纯人声朗诵 MP3">下载 MP3</a>
+        </div>
+        <audio controls preload="metadata" src="voice.mp3" aria-label="纯人声朗诵"></audio>
+      </article>
+    </section>
+    <footer>唐 · 李白《将进酒》　合成男声朗诵 · 原创配乐</footer>
+  </main>
+  <script>
+    const players = document.querySelectorAll('video, audio');
+    for (const player of players) {
+      player.addEventListener('play', () => {
+        for (const other of players) {
+          if (other !== player) other.pause();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
